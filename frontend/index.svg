@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+    lang="en"
+    width="100%"
+    viewBox="0 0 1000 900">
+
+    <title>Personal Expense Dashboard</title>
+
+    <rect id="background"
+        width="1000"
+        height="1000"/>
+
+    <text id="app-title" x="40" y="55">
+        Personal Expense
+    </text>
+
+    <text id="app-subtitle" x="40" y="85">
+        Personal finance dashboard
+    </text>
+
+    <g id="dashboard">
+
+        <rect class="summary-card"
+            x="40" y="120"
+            width="285" height="120"
+            rx="14"/>
+
+        <text class="card-label" x="60" y="155">
+            Balance
+        </text>
+
+        <text id="balance"
+            class="card-value"
+            x="60" y="200">
+            0 UZS
+        </text>
+
+        <rect class="summary-card"
+            x="355" y="120"
+            width="285" height="120"
+            rx="14"/>
+
+        <text class="card-label" x="375" y="155">
+            Income
+        </text>
+
+        <text id="income"
+            class="card-value income-value"
+            x="375" y="200">
+            0 UZS
+        </text>
+
+        <rect class="summary-card"
+            x="670" y="120"
+            width="285" height="120"
+            rx="14"/>
+
+        <text class="card-label" x="690" y="155">
+            Expenses
+        </text>
+
+        <text id="expenses"
+            class="card-value expense-value"
+            x="690" y="200">
+            0 UZS
+        </text>
+
+    </g>
+
+    <foreignObject x="40" y="265" width="915" height="220">
+        <div xmlns="http://www.w3.org/1999/xhtml"
+            lang="en-US"
+            class="transaction-form">
+
+            <h2>Add Transaction</h2>
+
+            <form id="transaction-form">
+                <label for="type">Type</label>
+                <select id="type" name="type" required="required">
+                    <option value="expense">Expense</option>
+                    <option value="income">Income</option>
+                </select>
+
+                <label for="title">Title</label>
+                <input id="title"
+                    name="title"
+                    type="text"
+                    placeholder="e.g. Monthly salary"
+                    required="required"/>
+                
+                <label for="category">Category</label>
+                <input id="category"
+                    name="category"
+                    type="text"
+                    placeholder="e.g. Food"
+                        required="required"/>
+                
+                <label for="amount">Amount (UZS) </label>
+                <input id="amount"
+                       name="amount"
+                       type="number"
+                       min="1"
+                       step="1"
+                       required="required"/>
+
+                <label for="transaction_date">Date</label>
+                <input id="transaction_date"
+                       name="transaction_date"
+                       type="date"
+                       required="required"/>
+                
+                       <button type="submit">Save Transaction</button>
+            </form>
+        </div>
+    </foreignObject>
+
+   <g id="recent-transactions">
+
+        <text id="section-title" x="40" y="530">
+            Recent Transactions
+        </text>
+
+        <rect id="table-background"
+            x="40" y="555"
+            width="915" height="300"
+            rx="12"/>
+
+        <text class="table-heading" x="65" y="595">
+            Date
+        </text>
+        <text id=""></text>
+
+        <text class="table-heading" x="240" y="595">
+            Title
+        </text>
+
+        <text class="table-heading" x="510" y="595">
+            Category
+        </text>
+
+        <text class="table-heading" x="750" y="595">
+            Type
+        </text>
+
+        <text class="table-heading" x="850" y="595">
+            Amount
+        </text>
+
+        <text id="empty-message" x="65" y="635">
+            No transactions to display yet
+        </text>
+
+    </g>
+
+
+    <script href="/static/app.js?v=2"
+            type="text/javascript"></script>
+</svg>

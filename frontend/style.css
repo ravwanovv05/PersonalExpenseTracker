@@ -1,0 +1,125 @@
+
+/* Background */
+#background {
+    fill: #f3f5f9;
+}
+
+/* Header */
+#app-title {
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    fill: #17233c;
+}
+
+#app-subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    fill: #667085;
+}
+
+/* Summary cards */
+.summary-card {
+    fill: #ffffff;
+    stroke: #e4e7ec;
+    stroke-width: 1;
+}
+
+/* Labels */
+.card-label {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    fill: #667085;
+}
+
+/* Values */
+.card-value {
+    font-family: Arial, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    fill: #17233c;
+}
+
+.income-value {
+    fill: #168454;
+}
+
+.expense-value {
+    fill: #c33d47;
+}
+
+.transaction-form {
+    font-family: Arial, sans-serif;
+    color: #17233c;
+    background: #ffffff;
+    border: 1px solid #e4e7ec;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.transaction-form h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+}
+
+#transaction-form {
+    display: grid;
+    grid-template-columns: 100px 1fr 100px 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+#transaction-form label {
+    font-size: 13px;
+    color: #475467;
+}
+
+#transaction-form input,
+#transaction-form select {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 7px;
+    border: 1px solid #d0d5dd;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+#transaction-form button {
+    grid-column: 2 / 5;
+    padding: 9px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Transactions */
+#section-title {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    fill: #17233c;
+}
+
+#table-background {
+    fill: #ffffff;
+    stroke: #e4e7ec;
+    stroke-width: 1;
+}
+
+.table-heading {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    fill: #475467;
+}
+
+#empty-message {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    fill: #667085;
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<transactions currency="UZS">
+
+    <transaction id="1">
+        <title>Salary</title>
+        <amount>5000000</amount>
+        <type>income</type>
+    </transaction>
+
+    <transaction id="2">
+        <title>Groceries</title>
+        <amount>350000</amount>
+        <type>expense</type>
+    </transaction>
+
+    <transaction id="3">
+        <title>Transport</title>
+        <amount>100000</amount>
+        <type>expense</type>
+    </transaction>
+
+</transactions>

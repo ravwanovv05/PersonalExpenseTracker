@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+
+<application name="PersonalExpense">
+    <header>
+        <title>Personal Expense</title>
+        <description>Personal finance dashboard</description>
+    </header>
+    <dashboard>
+        <summary>
+            <card id="balance">
+                <label>Balance</label>
+                <value>0</value>
+                <currency>UZS</currency>
+            </card>
+            <card id="income">
+                <label>Income</label>
+                <value>0</value>
+                <currency>UZS</currency>
+            </card>
+            <card id="expenses">
+                <label>Expenses</label>
+                <value>0</value>
+                <currency>UZS</currency>
+            </card>
+            <card id="transaction-count">
+                <label>Transactions</label>
+                <value>2</value>
+                <description>Records</description>
+            </card>
+        </summary>
+        <transacton-form>
+            <heading>Add Transaction</heading>
+            <field id="title" label="Description">
+                Enter transaction description
+            </field>
+            <field id="amount" label="Amount (UZS)">
+                0
+            </field>
+            <field id="type" label="Transaction Type">
+                Expense
+            </field>
+            <action id="add-transaction">
+                Save
+            </action>
+        </transacton-form>
+        <transaction-list>
+            <heading>Recent Transactions</heading>
+
+            <transaction type="income">
+                <tite>Salary</tite>
+                <amount>5000000</amount>
+            </transaction>
+            <transaction type="expense">
+                <title>Groceries</title>
+                <amount>350000</amount>
+            </transaction>
+        </transaction-list>
+    </dashboard>
+</application>
